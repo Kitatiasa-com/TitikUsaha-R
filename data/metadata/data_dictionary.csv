@@ -1,0 +1,8 @@
+file,variable,definition,unit,spatial_level,period,status,source_url
+penduduk_kecamatan_2025.csv,kecamatan,Nama kecamatan,teks,Kecamatan,DKB Semester II 2024,verified,https://disdukcapil.bandung.go.id/api/public/uploads/buku-profil/PROFIL_PERKEMABANGAN_KEPENDUDUKAN_KOTA_BANDUNG_2025.pdf
+penduduk_kecamatan_2025.csv,jumlah_penduduk,Jumlah penduduk menurut DKB Semester II 2024,orang,Kecamatan,2024,verified,https://disdukcapil.bandung.go.id/api/public/uploads/buku-profil/PROFIL_PERKEMABANGAN_KEPENDUDUKAN_KOTA_BANDUNG_2025.pdf
+umkm_total_kota_bandung_2022_2025.csv,jumlah_umkm,Total usaha mikro,unit,Kota Bandung,2022-2025,verified,https://opendata.bandung.go.id/dataset/jumlah-usaha-mikro-di-kota-bandung
+umkm_jenis_usaha_2022_2023.csv,jumlah,Jumlah usaha mikro per jenis usaha,unit,Kota Bandung,2022,verified; 2023 partial,https://opendata.bandung.go.id/dataset/jumlah-usaha-mikro-berdasarkan-jenis-usaha-di-kota-bandung
+BIG RBI,geometry,Batas administrasi kecamatan,polygon,Kecamatan,Edisi layanan Juni 2026,live source,https://geoservices.big.go.id/rbi/rest/services/BATASWILAYAH/BATAS_KECAMATAN_AR/MapServer
+OpenStreetMap,POI,Tempat usaha dan fasilitas dengan tag OSM,point,Kecamatan,Live query; cache 24 jam,community mapped,https://www.openstreetmap.org/
+umkm_gmaps_bandung.csv,nama; alamat; kecamatan; latitude; longitude; rating; jenis_fnb,Usaha hasil pengumpulan Google Maps (lokal),unit,Kecamatan (dari alamat),Sesuai dataset Excel revisi,collected; not a census,https://www.google.com/maps
